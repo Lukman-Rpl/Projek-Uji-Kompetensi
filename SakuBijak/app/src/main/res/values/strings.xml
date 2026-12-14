@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SakuBijak</string>
+    <string name="back">Kembali</string>
+    <string name="profile_photo">Foto Profil</string>
+    <string name="name_icon">Ikon Nama</string>
+    <string name="email_icon">Ikon Email</string>
+    <string name="password_icon">Ikon Kunci Password</string>
+    <string name="title_wallet_management">Akun keuangan</string>
+    <string name="label_total_balance">Saldo tercatat</string>
+    <string name="label_your_wallets">Daftar akun keuangan</string>
+    <string name="msg_empty_wallet">Belum ada akun keuangan</string>
+    <string name="action_add_wallet">Tambah akun keuangan</string>
+    <string name="cd_add_wallet">Tambah akun keuangan baru</string>
+    <string name="cd_back">Kembali</string>
+</resources>

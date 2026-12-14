@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Verify Bottom Navigation Icons",
+			"type": "shell",
+			"command": ".\\gradlew.bat",
+			"args": [
+				":app:compileDebugKotlin",
+				"--console=plain"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

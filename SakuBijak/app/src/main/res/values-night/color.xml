@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bottom_nav_color_blue">#71C8B5</color>
+
+    <!-- Primary Colors - Disesuaikan agar lebih tenang di mata -->
+    <color name="primary_blue">#71C8B5</color>
+    <color name="primary_blue_dark">#174D46</color>
+    <color name="primary_blue_light">#95DDCE</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_blue">#71C8B5</color>
+    <color name="soft_blue">#1A3935</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#71C8A1</color>
+    <color name="warning_orange">#E5AE62</color>
+    <color name="accent_yellow">#D99A57</color>
+    <color name="danger_red">#F08A80</color>
+    <color name="teal_700">#71C8B5</color>
+
+    <!-- Neutral Colors (Warna Teks & Divider Mode Gelap) -->
+    <color name="text_primary">#E5EFEC</color>
+    <color name="text_secondary">#A9BCB7</color>
+    <color name="text_hint">#81938E</color>
+    <color name="divider">#2B403B</color>
+    <color name="background">#101D1A</color>
+
+    <!-- Background Variants (Warna Kartu & Container Mode Gelap) -->
+    <color name="card_white">#192925</color>
+    <color name="light_blue_bg">#203B35</color>
+    <color name="light_green_bg">#203A30</color>
+    <color name="light_red_bg">#402A27</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="background_dark">#101D1A</color>
+    <color name="surface_dark">#192925</color>
+    <color name="text_primary_dark">#E5EFEC</color>
+    <color name="text_secondary_dark">#A9BCB7</color>
+    <color name="text_hint_dark">#81938E</color>
+
+    <!-- Common Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

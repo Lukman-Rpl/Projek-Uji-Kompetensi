@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bottom_nav_color_blue">#126B61</color>
+    <color name="primary_blue">#126B61</color>
+    <color name="primary_blue_dark">#0B4E47</color>
+    <color name="primary_blue_light">#39A995</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_blue">#39A995</color>
+    <color name="soft_blue">#DDF3EE</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#178363</color>
+    <color name="warning_orange">#D99132</color>
+    <color name="accent_yellow">#C27A28</color>
+    <color name="danger_red">#D85E58</color>
+    <color name="teal_700">#126B61</color>
+
+    <!-- Neutral Colors -->
+    <color name="text_primary">#1D302D</color>
+    <color name="text_secondary">#647672</color>
+    <color name="text_hint">#91A09C</color>
+    <color name="divider">#E2EAE7</color>
+    <color name="background">#F3F7F5</color>
+
+    <!-- Background Variants -->
+    <color name="card_white">#FFFFFF</color>
+    <color name="light_blue_bg">#EAF5F2</color>
+    <color name="light_green_bg">#E8F4EE</color>
+    <color name="light_red_bg">#FFF0EE</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="text_primary_dark">#E1E1E1</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="text_hint_dark">#757575</color>
+
+    <!-- Common Colors (untuk kedua mode) -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
